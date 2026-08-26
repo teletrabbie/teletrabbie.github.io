@@ -1,4 +1,5 @@
 const siteSentences = [
+  "Positioniere dich als Dump möglichst im 45° Winkel mit klaren Cuts in 90° nach vorn oder auf Bruchsseite.",
   "Geniesse jeden Moment auf und neben dem Feld.",
   "Aktive Körperspannung und Angriffsposition bis in die Fingerspitzen.",
   "Denke und handle wie ein Elite-Spieler.",
